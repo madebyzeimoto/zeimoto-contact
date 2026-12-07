@@ -117,7 +117,7 @@ Swup navigation, required-field and email errors, correction and retry, success,
 and transport failure. Confirm receipt of both email bodies and the reply-to
 address. Do not use a real recipient for automated delivery checks.
 
-Frontend markup uses direct `mds-contact-form-*` part hooks and `mds-contact-form-field--error` for validation state. The submit button uses `mds-button-primary`. Field layout and styling belong to the mounted project components; the plugin does not supply a generic form stylesheet.
+Frontend markup uses direct `mds-contact-form-*` part hooks and `mds-contact-form-field--error` for validation state. The submit button uses `mds-button-primary`, and the spam trap is hidden with the mounted `mds-is-visually-hidden` state class rather than an inline style. Field layout and styling belong to the mounted project components; the plugin does not supply a generic form stylesheet.
 
 ## Development environment
 

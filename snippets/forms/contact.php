@@ -19,7 +19,7 @@ $formId = "contact-" . bin2hex(random_bytes(8));
   <form class="mds-contact-form-body" action="<?= html(url("forms/contact")) ?>" method="post" novalidate>
     <input type="hidden" name="csrf" value="<?= csrf() ?>">
 
-    <div class="mds-contact-form-trap" aria-hidden="true" style="position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden;">
+    <div class="mds-contact-form-trap mds-is-visually-hidden" aria-hidden="true">
       <label class="mds-contact-form-label" for="<?= html($formId) ?>-hp">Leave this empty</label>
       <input class="mds-contact-form-input" type="text" id="<?= html($formId) ?>-hp" name="hp" tabindex="-1" autocomplete="off">
     </div>

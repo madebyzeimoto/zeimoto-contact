@@ -69,6 +69,8 @@ final class ContractTest extends PluginTestCase
     self::assertStringContainsString("Name &lt;unsafe&gt;", $html);
     self::assertStringContainsString("name=\"csrf\"", $html);
     self::assertStringNotContainsString("MAIL_TO", $html);
+    self::assertStringContainsString('class="mds-contact-form-trap mds-is-visually-hidden"', $html);
+    self::assertStringNotContainsString("style=", $html);
   }
   public function testDeliveryFailureIsControlledAndDoesNotSend(): void
   {
